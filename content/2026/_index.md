@@ -5,6 +5,8 @@ description: "Summary of recent advances led by the Mann Lab at the MPI for Bioc
 
 Looking back to 2026, we took proteomics deeper and broader, resolving cell types and tissue space at scale, and developed new high-throughput sample preparation and open-source analysis software. We also sharpened the strategy that will guide our department in the coming years: a method-driven core, centered around sample preparation, LC-MS and AI-driven data analysis, and applied programs from deep and single-cell proteomics to plasma, interactions, PTMs, spatial proteomics, and neurodegeneration that feed drive the consequent steps.
 
+[See our publication page for more details](publications/)
+
 {{< card-grid columns="4">}}
 
 {{< feature-card
