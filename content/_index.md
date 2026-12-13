@@ -1,4 +1,3 @@
-# MannLabs Research Highlights
-
-[2025](2025)
-[2026](2026)
+---
+title: MannLabs Research Highlights
+---
