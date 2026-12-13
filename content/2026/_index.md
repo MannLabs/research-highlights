@@ -3,7 +3,7 @@ title: "2026"
 description: "Summary of recent advances led by the Mann Lab at the MPI for Biochemistry in Munich in 2026"
 ---
 
-Looking back to 2026, we took proteomics deeper and broader, resolving cell types and tissue space at scale, and developed new high-throughput sample preparation and open-source analysis software. We also sharpened the strategy that will guide our department in the coming years: a method-driven core, centered around sample preparation, LC-MS and AI-driven data analysis, and applied programs from deep and single-cell proteomics to plasma, interactions, PTMs, spatial proteomics, and neurodegeneration that feed drive the consequent steps.
+Looking back on 2026, we took proteomics deeper and broader, resolving cell types and tissue space at scale, and developed new high-throughput sample preparation and open-source analysis software. We also sharpened the strategy that will guide our department in the coming years: a method-driven core, centered on sample preparation, LC-MS and AI-driven data analysis, and applied programs from deep and single-cell proteomics to plasma, interactions, PTMs, spatial proteomics, and neurodegeneration that drive subsequent steps.
 
 [See our publication page for more details](publications/)
 
@@ -29,7 +29,7 @@ textColor="#222222"
 
 {{< feature-card
 title="Bioinformatics"
-description="New computational methods developed by the MannLabs"
+description="New computational methods developed by the Mann Lab"
 url="publications/#bioinformatics-and-software"
 image="images/2026/alphaquant.png"
 alpha=0.8
@@ -47,6 +47,6 @@ textColor="#222222"
 
 {{< /card-grid >}}
 
-This year, we [published](publications/#technology-advances) 8 papers as last or corresponding author, including six research articles in Cell, Nature Metabolism, Nature Communications, Molecular Systems Biology, Nature Cardiovascular Research and Clinical Proteomics and two opinion pieces in Nature Methods and Nature Biotechnology, along with 16 preprints. Our work ranged from cell type-resolved maps of the human body and liver to biomarkers for multiple sclerosis and Parkinson’s disease and spatial analysis of atherosclerotic plaques. We released the first cell type-resolved, MS-based proteomic map of the human body, in collaboration with and integrated into the Human Protein Atlas.
+This year, we [published](publications/#technology-advances) 8 papers as last or corresponding author, including six research articles in Cell, Nature Metabolism, Nature Communications, Molecular Systems Biology, Nature Cardiovascular Research and Clinical Proteomics, and two opinion pieces in Nature Methods and Nature Biotechnology, along with 16 preprints. Our work ranged from cell type-resolved maps of the human body and liver to biomarkers for multiple sclerosis and Parkinson’s disease and spatial analysis of atherosclerotic plaques. We released the first cell type-resolved, MS-based proteomic map of the human body, in collaboration with and integrated into the Human Protein Atlas.
 
-**Matthias Mann** was further named a recipient of the prestigious Canada Gairdner International Award for establishing the foundations of modern systems proteomics, together with Ruedi Aebersold and John Yates III.
+**Matthias Mann** was also named a recipient of the prestigious Canada Gairdner International Award for establishing the foundations of modern systems proteomics, together with Ruedi Aebersold and John Yates III.

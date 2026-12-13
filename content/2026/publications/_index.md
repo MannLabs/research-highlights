@@ -21,7 +21,7 @@ In 2026 the lab added new tools for sensitive, scalable and multimodal proteomic
 {{< citation title="AlphaPeptTools: scverse-native analysis of mass spectrometry-based proteomics" authors="Brennsteiner V, Diedrich L, Ben-Moshe S, Schwörer M, Wallmann G, Zeng W-F, scverse proteomics consortium, Theis FJ, Mann M" journal="bioRxiv" issue="2026.09.11.750886" url="https://doi.org/10.64898/2026.09.11.750886" summary="Analysis toolkit that makes MS-based proteomics data natively usable in the scverse ecosystem." >}}
 {{< citation title="AI proteomics: from protein identification to virtual cells" authors="Sun Y, A J, Liu Z, Sun R, Qian L, Payne SH, Bittremieux W, Ralser M, Li C, Chen Y, Dong Z, Perez-Riverol Y, Khan A, Sander C, Aebersold R, Vizcaíno JA, Krieger JR, Yao J, Han W, Zhang L, Zhu Y, Xuan Y, Sun BB, Qiao L, Hermjakob H, Tang H, Gao H, Deng Y, Zhong Q, Chang C, Bandeira N, Li M, E W, Sun S, Yang Y, Omenn GS, Zhang Y, Xu P, Fu Y, Liu X, Overall CM, Wang Y, Deutsch EW, Chen L, Cox J, Demichev V, He F, Huang J, Jin H, Liu C, Li N, Luan Z, Song J, Yu K, Wan W, Wang T, Zhang K, Zhang L, Bell PA, Mann M, Zhang B, Guo T" journal="Nat Methods" issue="2026 Sep;23(9):1697-1709" url="https://doi.org/10.1038/s41592-026-03085-y" summary="Perspective on where AI is driving proteomics, from peptide identification to AI virtual cells." >}}
 {{< citation title="Deep Learning-Driven Fragment Ion Selection for Improved Quantification in MS based Proteomics" authors="Vu DT, Wallmann G, Thielert M, Ugur E, Oeller M, Zwiebel M, Ammar C, Mann M" journal="bioRxiv" issue="2026.01.08.698341" url="https://doi.org/10.64898/2026.01.08.698341" summary="QuantSelect, a deep learning framework that combines fragment-ion quality features into one quality score before label-free quantification, to improve quantification accuracy and reliability." >}}
-{{< citation title="FastaLake selects compact metaproteomic databases from large sequence reservoirs by de novo peptide lookup" authors="Treit PV, Rosenberger FA, Hartout P, Lebedev M, Xiao J, Zwiebel M, Geyer PE, Sinha A, Wallmann G, Brennsteiner V, Korff K, Rodriguez EH, Zeng W-F, Strauss MT, Keller MI, Kuhn M, Trebicka J, Junot C, Arumugam M, Grembi JA, Shalon D, Huang KC, Borgwardt K, Müller-Reif JB, Mann M" journal="bioRxiv" issue="2026.10.08.757395" url="https://doi.org/10.64898/2026.10.08.757395" summary="Open-source software that uses AlphaNovo de novo peptide predictions to select compact protein databases for metaproteomics. In two stool cohorts it identified about as many peptides as matched metagenomic databases, and 20-35% more in intestinal fluid, at the same 1% peptide FDR; compact databases also allowed non-specific searches of all 347 CapScan acquisitions. Code: github.com/MannLabs/fasta-lake" >}}
+{{< citation title="FastaLake selects compact metaproteomic databases from large sequence reservoirs by de novo peptide lookup" authors="Treit PV, Rosenberger FA, Hartout P, Lebedev M, Xiao J, Zwiebel M, Geyer PE, Sinha A, Wallmann G, Brennsteiner V, Korff K, Rodriguez EH, Zeng W-F, Strauss MT, Keller MI, Kuhn M, Trebicka J, Junot C, Arumugam M, Grembi JA, Shalon D, Huang KC, Borgwardt K, Müller-Reif JB, Mann M" journal="bioRxiv" issue="2026.10.08.757395" url="https://doi.org/10.64898/2026.10.08.757395" summary="Open-source software that uses AlphaNovo de novo peptide predictions to select compact protein databases for metaproteomics. In two stool cohorts it identified about as many peptides as matched metagenomic databases, and 20-35% more in intestinal fluid, at the same 1% peptide FDR; compact databases also allowed non-specific searches of all 347 CapScan acquisitions." >}}
 {{< /citation-group >}}
 
 ## Applications in Biology and Medicine
@@ -50,7 +50,7 @@ From cerebrospinal fluid to urine and plasma, we pushed proteomics toward routin
 
 Many of this year’s results grew out of collaborations. Within the Max Planck Institute of Biochemistry, we worked with Karsten Borgwardt, F. Ulrich Hartl and Brenda Schulman. In Munich, the multiple sclerosis CSF study was carried out with clinical partners at TUM and LMU in ClinSpect-M2, the BMBF-funded Clinical Mass Spectrometry Center Munich, and Lars Maegdefessel’s group (TUM/DZHK) co-led the carotid plaque work. With Mathias Uhlén and Cecilia Lindskog, our cell type atlas was integrated into the Human Protein Atlas.
 
-Beyond our own papers, proteomics contributed to projects led by others: [a de novo insulin receptor agonist](https://doi.org/10.64898/2026.05.04.722722) with David Baker, Domenico Accili and Eunhee Choi labs; a genome-scale screen for retinal pigment epithelium resilience factors and [a functional atlas of viral microproteins](https://doi.org/10.64898/2026.08.23.746553) with Jonathan Weissman’s lab; and [a deep-learning analysis of 48,594 UK Biobank plasma proteomes](https://doi.org/10.1038/s41467-025-67235-0) led by Simon Rasmussen in Copenhagen.
+Beyond our own papers, proteomics contributed to projects led by others: [a de novo insulin receptor agonist](https://doi.org/10.64898/2026.05.04.722722) with the labs of David Baker, Domenico Accili and Eunhee Choi; a genome-scale screen for retinal pigment epithelium resilience factors and [a functional atlas of viral microproteins](https://doi.org/10.64898/2026.08.23.746553) with Jonathan Weissman’s lab; and [a deep-learning analysis of 48,594 UK Biobank plasma proteomes](https://doi.org/10.1038/s41467-025-67235-0) led by Simon Rasmussen in Copenhagen.
 
 ## Grants
 
@@ -59,19 +59,16 @@ Beyond our own papers, proteomics contributed to projects led by others: [a de n
 
 ## Training and Recognition
 
-**Gairdner International Award.** In March 2026, Matthias Mann was named a recipient of the Canada Gairdner International Award, together with John R. Yates III and Ruedi Aebersold, for establishing the foundations of modern systems proteomics.
+**Gairdner International Award.** In March 2026, [Matthias Mann was named a recipient of the Canada Gairdner International Award](https://www.biochem.mpg.de/matthias-mann-and-wolfgang-baumeister-receive-2026-gairdner-international-awards), together with John R. Yates III and Ruedi Aebersold, for establishing the foundations of modern systems proteomics.
 
 **400,000 citations.** In October 2026, Matthias Mann’s work passed 400,000 citations on Google Scholar.
 
-Five PhD students have graduated this year: Duc Tung Vu, Andreas Metousis, Maximilian Zwiebel, Caroline Weiss, Peter Treit.
+Five PhD students have graduated this year: Duc Tung Vu, Andreas Metousis, Maximilian Zwiebel, Caroline Weiss, Peter Treit. We wish them all the best in their future endeavors!
 
 HUPO 2026 in Singapore: Katherine Madden won the Poster Competition, Elena Kratz was runner-up, and Kathrin Korff was runner-up in the Thesis Competition.
 
-ESCP conference 2026: Lucas Diedrich won third place in the poster competition. 
+ESCP conference 2026: Lucas Diedrich won third place in the poster competition.
 
-scVerse conference 2026: Vincenth Brennsteiner won the third place for his talk on AlphaPeptTools and Lucas Diedrich won third place in the poster competition. 
+scverse conference 2026: Vincenth Brennsteiner won third place for his talk on AlphaPeptTools, and Lucas Diedrich won third place in the poster competition.
 
 Junior Scientist Publication Award of the Max Planck Institute of Biochemistry: Caroline Weiss and Jakob Bader were recognized for their research, published in Nature Metabolism and Cell.
-
-New grants: in May 2026, Aligning Science Across Parkinson’s (ASAP), in partnership with The Michael J. Fox Foundation, awarded the lab two grants for Parkinson’s disease research (see above).
-
