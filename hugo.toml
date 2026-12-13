@@ -26,7 +26,7 @@ theme = 'papermod'
 
     [params.homeInfoParams]
         Title = "MannLabs Research Highlights"
-        Content = "The MannLabs, led by Prof. Matthias Mann, pioneers mass spectrometry-based proteomics with a focus on signal transduction, biomarker discovery, and metabolic diseases. Here, we share ongoing research efforts, best practices, and insights for the public and other researchers."
+        Content = "The MannLabs, led by Prof. Matthias Mann, pioneers mass spectrometry-based proteomics with a focus on signal transduction, biomarker discovery, and metabolic diseases. Here, we share ongoing research efforts for the public and other researchers."
 
 
     [params.label]
