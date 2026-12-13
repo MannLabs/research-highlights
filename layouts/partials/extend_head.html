@@ -1,6 +1,7 @@
 <style>
 :root {
-    --main-width: min(900px, 100vw - 2 * var(--gap, 24px));
+    /* Narrow enough to keep lines readable, so text, cards and citation groups can share one column width */
+    --main-width: min(800px, 100vw - 2 * var(--gap, 24px));
     --theme: rgb(255, 255, 255);
     --code-bg: rgb(252, 252, 252);
     --highlight: #323492;
@@ -35,13 +36,35 @@ a:hover {
     text-align: left;
 }
 
-/* Keep running text near 70 characters per line; figures, cards and citation groups keep the full width */
-.post-content > p,
-.post-content > ul,
-.post-content > ol,
-.post-content > blockquote,
 .home-info .entry-content {
     max-width: 70ch;
+}
+
+/* The theme's .md-content rules size every h3 at 24px and underline every link; the
+   card and citation shortcodes are designed without them, so restore their own styling */
+.md-content .feature-content h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.15rem;
+    line-height: 1.3;
+}
+
+.md-content .feature-content h3 a,
+.md-content a.citation-title,
+.md-content a.citation-journal-link {
+    text-decoration: none;
+}
+
+.md-content .feature-content h3 a:hover,
+.md-content a.citation-title:hover,
+.md-content a.citation-journal-link:hover .citation-journal {
+    text-decoration: underline;
+}
+
+/* The description is a subtitle to the page title, not body text */
+.page-header .post-description {
+    margin-top: 6px;
+    font-size: 15px;
+    color: var(--secondary);
 }
 
 /* The intro sits under a centered logo and title, so center its column too */
