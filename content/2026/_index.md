@@ -9,7 +9,7 @@ Looking back to 2026, we took proteomics deeper and broader, resolving cell type
 
 {{< feature-card
 title="Proteomics Methods"
-description="Methodological advances driven by the MannLabs"
+description="Methodological advances driven by the Mann Lab"
 url="publications/#proteomics-methods"
 image="images/2026/p-spec.png"
 alpha=0.4
