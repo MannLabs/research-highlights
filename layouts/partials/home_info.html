@@ -1,7 +1,7 @@
 {{- with site.Params.homeInfoParams }}
 <article class="first-entry home-info">
     <header class="entry-header">
-        <img src="/images/icons/mann-labs-logo.png" alt="MannLabs Logo" class="home-logo">
+        <img src="{{ "images/icons/mann-labs-logo.png" | relURL }}" alt="MannLabs Logo" class="home-logo">
         <h1>{{ .Title | markdownify }}</h1>
     </header>
     <div class="entry-content">
