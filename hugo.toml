@@ -1,6 +1,6 @@
 baseURL = 'https://mannlabs.github.io/research-highlights/'
 languageCode = 'en-us'
-title = 'MannLabs Research Highlights 2025'
+title = 'MannLabs Research Highlights'
 theme = 'papermod'
 
 [params]
@@ -44,6 +44,11 @@ theme = 'papermod'
         name = "2025"
         url = "/2025/"
         weight = 0
+    [[menu.main]]
+        identifier = "2026"
+        name = "2026"
+        url = "/2026/"
+        weight = 1
 
 [markup]
     [markup.goldmark]
