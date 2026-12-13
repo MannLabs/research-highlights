@@ -17,7 +17,7 @@ on:
       hugoVersion:
         description: "Hugo Version"
         required: false
-        default: "0.146.0"
+        default: "0.172.2"
 
 # Allow one concurrent deployment
 concurrency:
@@ -40,7 +40,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: ${{ github.event.inputs.hugoVersion || '0.146.0' }}
+      HUGO_VERSION: ${{ github.event.inputs.hugoVersion || '0.172.2' }}
     steps:
       - name: Install Hugo CLI
         run: |
@@ -55,8 +55,6 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Get Theme
         run: git submodule update --init --recursive
-      - name: Update theme to Latest commit
-        run: git submodule update --remote --merge
       - name: Build with Hugo
         run: |
           hugo \
