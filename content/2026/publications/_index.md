@@ -65,6 +65,7 @@ Beyond our own papers, proteomics contributed to projects led by others: [a de n
 **400,000 citations.** In October 2026, Matthias Mann’s work passed 400,000 citations on Google Scholar.
 
 Five PhD students have graduated this year: Duc Tung Vu, Andreas Metousis, Maximilian Zwiebel, Caroline Weiss, Peter Treit. We wish them all the best in their future endeavors!
+Our alumni Thierry Nordmann has started his [own lab](https://research.massgeneralbrigham.org/en/institutes-centers/department-of-dermatology-research/nordmann-lab-molecular-and-spatial-biology-of-skin) at the Broad Institute and Mass General Hospital.
 
 HUPO 2026 in Singapore: Katherine Madden won the Poster Competition, Elena Kratz was runner-up, and Kathrin Korff was runner-up in the Thesis Competition.
 
