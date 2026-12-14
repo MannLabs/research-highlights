@@ -38,16 +38,11 @@
 </div>
 {{- end }}
 
-<!-- If condition added -->
-<!-- Do not subpage content to home-->
-{{- if not .IsHome }}
+{{- /* Only the home page lists sub-pages: one entry per year, newest first.
+       Year pages link to their publication page in their own text, so a list there only repeats it. */}}
+{{- if .IsHome }}
 
-  {{- $pages := union .RegularPages .Sections }}
-
-  {{- if .IsHome }}
-  {{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
-  {{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true"  }}
-  {{- end }}
+  {{- $pages := site.Sections.ByTitle.Reverse }}
 
   {{- $paginator := .Paginate $pages }}
 
