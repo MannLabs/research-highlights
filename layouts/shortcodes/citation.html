@@ -6,8 +6,15 @@
 {{- $summary := .Get "summary" -}}
 {{- $background := .Get "background" | default "transparent" -}}
 {{- $size := .Get "size" | default "0.8em" -}}
+{{- /* Preprints are recognised from the server name so existing cards need no extra parameter;
+       perspectives and reviews cannot be told apart from journal articles and must set type explicitly */ -}}
+{{- $isPreprint := in (slice "biorxiv" "medrxiv") (lower $journal) -}}
+{{- $type := .Get "type" | default (cond $isPreprint "preprint" "article") | lower -}}
+{{- $typeLabels := dict "perspective" "Perspective" "review" "Review" "article" "Article" "preprint" "Preprint" -}}
+{{- $kind := cond (in (slice "perspective" "review") $type) "opinion" $type -}}
 
-<div class="citation" style="background-color: {{ $background }}; font-size: {{ $size }};">
+<div class="citation citation--{{ $kind }}" style="background-color: {{ $background }}; font-size: {{ $size }};">
+  <span class="citation-type">{{ index $typeLabels $type | default $type }}</span>
   {{- if $url -}}
   <a href="{{ $url }}" target="_blank" rel="noopener" class="citation-title">
     {{ $title }}
@@ -32,10 +39,43 @@
 <style>
   .citation {
     width: 100%;
-    border-radius: 8px;
+    border-left: 3px solid transparent;
+    border-radius: 0 6px 6px 0;
     padding: 0.5em 0.75em;
     margin-bottom: 0.25em;
     text-align: left;
+  }
+
+  /* The left rule fades with the level of review: perspectives strongest, preprints grey */
+  .citation--opinion { border-left-color: #323492; }
+  .citation--article { border-left-color: #a4a5d0; }
+  .citation--preprint { border-left-color: #bdbdbd; }
+
+  .citation-type {
+    display: inline-block;
+    margin-right: 0.45em;
+    padding: 0 0.55em;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-size: 0.85em;
+    font-weight: 600;
+    line-height: 1.55;
+    vertical-align: 0.08em;
+  }
+
+  .citation--opinion .citation-type {
+    background: #323492;
+    color: #ffffff;
+  }
+
+  .citation--article .citation-type {
+    border-color: #323492;
+    color: #323492;
+  }
+
+  .citation--preprint .citation-type {
+    background: #e7e7e7;
+    color: #555555;
   }
 
   .citation-title {
