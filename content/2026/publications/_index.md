@@ -69,13 +69,15 @@ The work of our PhD students was recognized on several occasions. At **HUPO 2026
 At the beginning of the year, Caroline Weiss and Jakob Bader received the **Junior Scientist Publication Award of the Max Planck Institute of Biochemistry** for studies published in [Nature Metabolism](https://doi.org/10.1038/s42255-026-01459-2) and [Cell](https://doi.org/10.1016/j.cell.2026.01.017), respectively as part of their PhD work.
 
 
-## Looking ahead 
+## Looking ahead
 
-Looking ahead to 2027, we will build on the technology and growing resources set up in 2026. We will:
+Looking ahead to 2027, we will build on the methods and resources established this year. 
 
-- Grow our cell type-resolved body atlas into a living resource within the Human Protein Atlas
-- Take scalable workflows like HIP-MS to underexplored biological systems 
-- Extend our de-novo work to explore the dark proteome across fields  
-- Translate the technological gains in sensitivity and advanced search modes to our Parkinson's program. 
+We will:
 
-We are excited to see where technological advances and biological applications bring us! 
+- Continue to grow our cell type-resolved body atlas into a living resource for the community within the Human Protein Atlas project.
+- Take scalable workflows like HIP-MS to underexplored biological systems to chart the interaction networks in human cells. 
+- Combine our de-novo work like FastaLake with new computational approaches to explore the dark proteome across fields. 
+- Translate the technological gains in sensitivity and advanced search modes to understand the role of proteins in human disease, especially in our Parkinson's program. 
+
+We look forward to seeing where these technological advances and biological applications lead!
