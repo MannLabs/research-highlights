@@ -67,3 +67,15 @@ Five PhD students **completed their doctorates** this year: Duc Tung Vu, Andreas
 The work of our PhD students was recognized on several occasions. At **HUPO 2026 in Singapore**, Katherine Madden won the poster competition, Elena Kratz was runner-up in the same competition, and Kathrin Korff was runner-up in the thesis competition. Louisa Grauvogel won the Best Short Talk Award at the **SEMM workshop** in Milan. At the **ESCP conference** in Vienna, Lucas Diedrich won third place in the poster competition. At the **scverse conference 2026** in Copenhagen, Vincenth Brennsteiner won third place for his talk on AlphaPeptTools, and Lucas Diedrich won third place in the poster competition.
 
 At the beginning of the year, Caroline Weiss and Jakob Bader received the **Junior Scientist Publication Award of the Max Planck Institute of Biochemistry** for studies published in [Nature Metabolism](https://doi.org/10.1038/s42255-026-01459-2) and [Cell](https://doi.org/10.1016/j.cell.2026.01.017), respectively as part of their PhD work.
+
+
+## Looking ahead 
+
+Looking ahead to 2027, we will build on the technology and growing resources set up in 2026. We will:
+
+- Grow our cell type-resolved body atlas into a living resource within the Human Protein Atlas
+- Take scalable workflows like HIP-MS to underexplored biological systems 
+- Extend our de-novo work to explore the dark proteome across fields  
+- Translate the technological gains in sensitivity and advanced search modes to our Parkinson's program. 
+
+We are excited to see where technological advances and biological applications bring us! 
