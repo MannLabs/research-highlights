@@ -6,12 +6,18 @@ toc: true
 
 ## Technology Advances
 
-In 2026 the lab added new tools for sensitive, scalable and multimodal proteomics. HIP-MS is an ultra-high-throughput affinity-enrichment platform for interactome profiling, and in situ polymerized monolith tips make sample preparation reproducible and format-flexible, with a focus on biofluids. With SCIEX, we also advanced scanning DIA on the new ZenoTOF 8600 system, which records a precursor dimension for every fragment at tenfold higher ion flux. A new spatial proteogenomics workflow measures genome and proteome from the same cells, and matched single-cell proteome and transcriptome data show that the proteome defines cellular state while the transcriptome marks transitions. On the software side, AlphaPeptTools brings MS-based proteomics analysis into the scverse ecosystem, QuantSelect improves fragment-ion selection for quantification, and FastaLake builds compact search databases from de novo peptide evidence. Our Nature Methods Perspective sets out how AI is moving proteomics from protein identification toward virtual cells. These advances build the foundational platforms for future technological advances and biological insights in the lab.
+In 2026 the lab added new tools for sensitive, scalable and multimodal proteomics. HIP-MS is an ultra-high-throughput affinity-enrichment platform for interactome profiling, and in situ polymerized monolith tips make sample preparation reproducible and format-flexible, with a focus on biofluids. With SCIEX, we also advanced scanning DIA on the new ZenoTOF 8600 system, which records a precursor dimension for every fragment at tenfold higher ion flux. 
+
+There's recent progress in integrating MS-proteomics with additional modalities: A new spatial proteogenomics workflow measures genome and proteome from the same cells, and matched single-cell proteome and transcriptome data show that the proteome defines cellular state while the transcriptome marks transitions. With the Hornung lab, we established SPARCS, which brings genome-wide CRISPR screens to complex image-based phenotypes and reads out the proteome of the selected cells.
+
+On the software side, AlphaPeptTools brings MS-based proteomics analysis into the scverse ecosystem, QuantSelect improves fragment-ion selection for quantification, and FastaLake builds compact search databases from de novo peptide evidence. Our Nature Methods Perspective sets out how AI is moving proteomics from protein identification toward virtual cells. These advances build the foundational platforms for future technological advances and biological insights in the lab.
 
 {{< citation-group heading="Proteomics Methods" >}}
 {{< citation title="In situ polymerized monolith tips for reproducible, format-flexible proteomic sample preparation applied to biofluids" authors="Korff K, Henneberg L, Oliinyk D, Eikmeier N, Schüle AM, Heymann T, Schebesta A-S, Albrecht V, Kaiser CJO, Mann M, Müller-Reif JB" journal="Molecular and Cellular Proteomics" issue="Oct 27;25(12):101696" url="https://doi.org/10.1016/j.mcpro.2026.101696" summary="Monolith-based tips for reproducible sample preparation, applied to biofluids." >}}
 {{< citation title="HIP-MS: An ultra-high-throughput, sensitive, and versatile affinity enrichment platform for static and dynamic interactome profiling" authors="Grauvogel L, Zollbrecht E, Heymann T, Brennsteiner V, Pensl C, Michaelis AC, Mann M" journal="bioRxiv" issue="2026.06.03.729763" url="https://doi.org/10.64898/2026.06.03.729763" summary="Affinity enrichment platform for profiling static and dynamic protein interactomes." >}}
 {{< citation title="Scanning DIA on the ZenoTOF 8600 system records a precursor dimension for every fragment at tenfold higher ion flux" authors="Heymann T, Oliinyk D, Henneberg L, Baggio Lorenz M, Eikmeier N, Thielert M, Oeller M, Grauvogel L, Sun Y, Sitron CS, Loyd B, Le Blanc Y, Bloomfield N, Guna M, Carew A, Ryumin P, Nieckarz R, Pradhan A, Batruch I, Causon J, Chelur A, Ivosev G, Tran K, Talamantes T, Schneider B, Wighton J, Castro-Perez J, Mann M" journal="bioRxiv" issue="2026.03.12.711261" url="https://doi.org/10.64898/2026.03.12.711261" summary="Developed with SCIEX on its compact ZenoTOF 8600 system, scanning quadrupole DIA (ZT Scan DIA) outperforms conventional variable-window DIA in identifications and quantitative reproducibility, across applications from single cells to post-translational modifications." >}}
+{{< citation title="SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening" authors="Schmacke NA, Mädler SC, Wallmann G, Metousis A, Varlamova V, Steigerwald S, Christ SB, Bérouti M, Harz H, Leonhardt H, Theis FJ, Mann M, Hornung V" journal="Cell" issue="2026 Oct 6" url="https://doi.org/10.1016/j.cell.2026.09.021" summary="Microscopy-based platform for genome-wide CRISPR screens on single-cell images that isolates hit cells by laser microdissection. Screens of autophagosome formation and STING activation across 70 million cells recovered most macroautophagy genes and identified GPHR as a pH-dependent regulator of STING, with proteomics of the isolated cells as readout." >}}
+
 {{< citation title="Cell-type-resolved spatial proteogenomics from matched genome and proteome of the same cells" authors="Zwiebel M, Wahle M, Stadler R, Levesque MP, Dummer R, Nordmann TM, Mann M" journal="bioRxiv" issue="2026.07.09.737478" url="https://doi.org/10.64898/2026.07.09.737478" summary="Spatial workflow measuring genome and proteome from the same cells." >}}
 {{< citation title="In the same cell, the proteome defines cellular state and the transcriptome marks transitions" authors="Thielert M, Ugur E, Zwiebel M, Oeller M, Diekmann C, Eikmeier N, Suppinger S, Diedrich L, Steigerwald S, Sinha A, Liberali P, Ziegenhain C, Mann M" journal="bioRxiv" issue="2026.08.25.746940" url="https://doi.org/10.64898/2026.08.25.746940" summary="Matched single-cell proteome and transcriptome measurements." >}}
 {{< /citation-group >}}
@@ -22,11 +28,18 @@ In 2026 the lab added new tools for sensitive, scalable and multimodal proteomic
 {{< citation title="AlphaPeptTools: scverse-native analysis of mass spectrometry-based proteomics" authors="Brennsteiner V, Diedrich L, Ben-Moshe S, Schwörer M, Wallmann G, Zeng W-F, scverse proteomics consortium, Theis FJ, Mann M" journal="bioRxiv" issue="2026.09.11.750886" url="https://doi.org/10.64898/2026.09.11.750886" summary="Analysis toolkit that makes MS-based proteomics data natively usable in the scverse ecosystem." >}}
 {{< citation title="Deep Learning-Driven Fragment Ion Selection for Improved Quantification in MS based Proteomics" authors="Vu DT, Wallmann G, Thielert M, Ugur E, Oeller M, Zwiebel M, Ammar C, Mann M" journal="bioRxiv" issue="2026.01.08.698341" url="https://doi.org/10.64898/2026.01.08.698341" summary="QuantSelect, a deep learning framework that combines fragment-ion quality features into one quality score before label-free quantification, to improve quantification accuracy and reliability." >}}
 {{< citation title="FastaLake selects compact metaproteomic databases from large sequence reservoirs by de novo peptide lookup" authors="Treit PV, Rosenberger FA, Hartout P, Lebedev M, Xiao J, Zwiebel M, Geyer PE, Sinha A, Wallmann G, Brennsteiner V, Korff K, Rodriguez EH, Zeng W-F, Strauss MT, Keller MI, Kuhn M, Trebicka J, Junot C, Arumugam M, Grembi JA, Shalon D, Huang KC, Borgwardt K, Müller-Reif JB, Mann M" journal="bioRxiv" issue="2026.10.08.757395" url="https://doi.org/10.64898/2026.10.08.757395" summary="Open-source software that uses AlphaNovo de novo peptide predictions to select compact protein databases for metaproteomics. In two stool cohorts it identified about as many peptides as matched metagenomic databases, and 20-35% more in intestinal fluid, at the same 1% peptide FDR; compact databases also allowed non-specific searches of all 347 CapScan acquisitions." >}}
+{{< citation title="Public biological resources as local columnar databases for AI agents" authors="Mann M, Korff K, Madden KG, Weiss CAM" journal="bioRxiv" issue="2026.11.30.770119" url="https://doi.org/10.64898/2026.11.30.770119" summary="Turns the Human Protein Atlas into a local database with a short skill file, so that AI agents can query it directly." >}}
 {{< /citation-group >}}
 
 ## Applications in Biology and Medicine
 
-Spatial proteomics resolved cell types in tissue, from the human body atlas to liver, plaques and α-synuclein inclusions; high-throughput workflows profiled thousands of patients, yielding biomarkers for multiple sclerosis and Parkinson’s disease.
+In 2026 we applied spatial and single-cell proteomics to human tissue at the level of individual cell types. 
+
+The cell type-resolved atlas of the human body covers 27 cell types across 14 tissues and quantifies about two-thirds of all protein-coding genes. We built this resource together with the Swedish Human Protein Atlas, into which it is integrated. 
+
+In the liver, single-cell spatial proteomics mapped hepatocyte zonation and showed how it breaks down when tissue architecture is disrupted. 
+In atherosclerosis, proteomics of 112 advanced carotid plaques revealed molecular subtypes within plaque regions, and Deep Visual Proteomics mapped smooth muscle cell phenotypes across more than 500 neighborhoods in 24 plaques. 
+In neurodegeneration, Aggregate DVP compared α-synuclein inclusions with the rest of the same cell. 
 
 {{< citation-group heading="Disease Biology and Spatial Proteomics" >}}
 {{< citation title="Single-cell spatial proteomics maps human liver zonation patterns and their vulnerability to disruption in tissue architecture" authors="Weiss CAM, Brown LA, Miranda L, Pellizzoni P, Steigerwald S, Remmert K, Hernandez JM, Borgwardt K, Kleiner DE, Ben-Moshe S, Rosenberger FA, Porat-Shliom N, Mann M" journal="Nat Metab" issue="2026 Mar;8(3):741-756" url="https://doi.org/10.1038/s42255-026-01459-2" summary="Maps hepatocyte zonation at single-cell resolution and its vulnerability to disrupted tissue architecture." >}}
@@ -36,7 +49,10 @@ Spatial proteomics resolved cell types in tissue, from the human body atlas to l
 {{< citation title="Aggregate Deep Visual Proteomics reveals selective organization of α-synuclein inclusions" authors="Oeller M, Vasconez Grunauer S, Sitron CS, Mahul Mellier A-L, Diedrich L, Schüle A, Ruf V, Oliinyk D, Kuttler F, Dransfeld U, Prassler J, Ben-Moshe S, Rodriguez E, Heymann T, Ugur E, Madden K, Sun Y, Ulrich C, Jasiqi Y, Lashuel HA, Hartl FU, Mann M" journal="bioRxiv" issue="2026.10.30.763157" url="https://doi.org/10.64898/2026.10.30.763157" summary="Aggregate DVP uses ultrasensitive mass spectrometry to profile laser-microdissected α-synuclein inclusions against the rest of the same cell or a matched host, to test whether inclusions are protective deposits, toxic species or failed degradation products." >}}
 {{< /citation-group >}}
 
-From cerebrospinal fluid to urine and plasma, we pushed proteomics toward routine clinical use, with biomarkers for multiple sclerosis and Parkinson’s disease and a framework for personalized diagnostics.
+From cerebrospinal fluid to urine and plasma, we pushed proteomics toward routine clinical use. In cerebrospinal fluid, a high-throughput workflow profiled about 5,000 individuals with neurological disorders and yielded a 22-protein panel that distinguishes multiple sclerosis from related inflammatory diseases. 
+In urine, proteomics of more than 1,200 people in three cohorts, together with rat models, defined a protein signature of LRRK2 dysfunction in Parkinson’s disease that reverses with kinase inhibition. 
+ADAPT-MS is a framework for personalized diagnostics from plasma and cerebrospinal fluid that keeps learning as new samples arrive. 
+Proteomics from the flowthrough of DNA and RNA extraction now yields a proteogenomic profile from a single cancer biopsy. In a perspective, we argue that deeper plasma proteomes are only useful if diagnostic accuracy is maintained.
 
 {{< citation-group heading="Clinical and Population Proteomics" >}}
 {{< citation type="perspective" title="Deeper is not always better" authors="Gao, H., Korff, K., Mann, M., Guo, T." journal="Nature Biotechnology" issue="Jun;44(6):897-900." url="https://doi.org/10.1038/s41587-026-03106-3" summary="Our review on how to reach deeper proteomes in plasma proteomics while maintaining diagnostic accuracy." >}}
@@ -60,7 +76,7 @@ Proteomics data from our lab also contributed to projects led by other groups: t
 
 ## Training and Recognition
 
-In March 2026, Matthias Mann was named a recipient of the **[Canada Gairdner International Award](https://www.biochem.mpg.de/matthias-mann-and-wolfgang-baumeister-receive-2026-gairdner-international-awards)**, together with John R. Yates III and Ruedi Aebersold, for establishing the foundations of modern systems proteomics. In October 2026, his work passed the milestone of **400,000 citations** on Google Scholar.
+In March 2026, Matthias Mann was named a recipient of the **[Canada Gairdner International Award](https://www.biochem.mpg.de/matthias-mann-and-wolfgang-baumeister-receive-2026-gairdner-international-awards)**, together with John R. Yates III and Ruedi Aebersold, for establishing the foundations of modern systems proteomics. In October 2026, his work passed the milestone of **400,000 citations** on Google Scholar. He was also inducted into the National Academy of Sciences.
 
 Five PhD students **completed their doctorates** this year: Duc Tung Vu, Andreas Metousis, Maximilian Zwiebel, Caroline Weiss and Peter Treit. Our alumnus Thierry Nordmann has started his **[own lab](https://research.massgeneralbrigham.org/en/institutes-centers/department-of-dermatology-research/nordmann-lab-molecular-and-spatial-biology-of-skin)** at the Broad Institute and Massachusetts General Hospital. Our post-doc alumnus André Michaelis has founded his **[start up bindera](https://www.linkedin.com/company/bindera/home/)** at the IZB campus Munich. We wish all the best to our alumni on their next steps!
 
@@ -71,13 +87,11 @@ At the beginning of the year, Caroline Weiss and Jakob Bader received the **Juni
 
 ## Looking ahead
 
-Looking ahead to 2027, we will build on the methods and resources established this year. 
+Looking ahead to 2027, we will concentrate on a small number of lines.
 
-We will:
-
-- Continue to grow our cell type-resolved body atlas into a living resource for the community within the Human Protein Atlas project.
-- Take scalable workflows like HIP-MS to underexplored biological systems to chart the interaction networks in human cells. 
-- Combine our de-novo work like FastaLake with new computational approaches to explore the dark proteome across fields. 
-- Translate the technological gains in sensitivity and advanced search modes to understand the role of proteins in human disease, especially in our Parkinson's program. 
-
-We look forward to seeing where these technological advances and biological applications lead!
+- Software: develop our open-source tools further, from AlphaDIA and AlphaQuant to AlphaPeptTools, and make public resources directly usable by AI agents.
+- The deep and dark proteome: use de novo sequencing with AlphaNovo to find peptides that database searches miss.
+- Interactomics: take HIP-MS to viral and human protein interaction networks at scale.
+- Signaling: bring phosphoproteomics to small cell numbers and to tissue at cell type resolution.
+- Plasma: move plasma proteomics further toward clinical use.
+- Parkinson’s disease: first results from our program with Aligning Science Across Parkinson’s.
