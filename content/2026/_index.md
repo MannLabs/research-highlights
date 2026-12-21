@@ -5,7 +5,7 @@ description: "Summary of recent advances led by the Mann Lab at the MPI for Bioc
 
 ## The proteomics flywheel
 
-Looking back on 2026, we took proteomics deeper and broader, resolving cell types and tissue space at scale, and developed new high-throughput sample preparation and open-source analysis software. We also sharpened the strategy that will guide our department in the coming years: a method-driven core, centered on sample preparation, LC-MS and AI-driven data analysis, and applied programs from deep and single-cell proteomics to plasma, interactions, PTMs, spatial proteomics, and neurodegeneration that drive subsequent steps, which we call the _proteomics flywheel_.
+Looking back on 2026, we took proteomics deeper and broader, resolving cell types and tissue space at scale, while developing new high-throughput sample preparation methods and open-source analysis software. We also sharpened the strategy that will guide our department in the coming years, which we call the _proteomics flywheel_: a method-driven core, centered on sample preparation, LC-MS, and AI-driven data analysis, complemented with applied programs from spatial and single-cell proteomics to plasma, interactomics, PTMs, and neurodegeneration, that drive and motivate technological developments.
 
 [See our publication page for more details](publications/)
 
